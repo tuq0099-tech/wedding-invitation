@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة زواج حمزة وتقى</title>
+<meta name="theme-color" content="#0f1a35">
+<style>
+:root{--navy:#0f1a35;--blue:#9dc1e8;--ink:#17233f;--pearl:#f6f8fb}
+*{box-sizing:border-box}html{background:var(--navy)}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#0f1a35 0%,#1c2d55 55%,#aebed5 100%) fixed;color:var(--pearl);text-align:center;min-height:100vh}.page{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 16px}.card{width:min(520px,100%);padding:38px 22px;border:1px solid rgba(255,255,255,.28);background:rgba(15,26,53,.72);box-shadow:0 20px 55px rgba(0,0,0,.35);border-radius:24px;backdrop-filter:blur(8px)}.ring{width:92px;height:92px;margin:0 auto 20px;border-radius:50%;border:2px solid var(--blue);box-shadow:inset 0 0 0 8px rgba(255,255,255,.06),0 0 30px rgba(157,193,232,.25);display:grid;place-items:center;font-size:37px}h1{margin:8px 0;font-size:38px;line-height:1.25}.names{font-size:28px;margin:10px 0}.sub{line-height:1.9;color:#e7edf7}.details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}.box{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 8px}.box strong{display:block;font-size:21px}.countdown{display:flex;justify-content:center;direction:ltr;gap:8px;margin:20px 0}.countdown div{width:68px;border-radius:12px;background:rgba(255,255,255,.08);padding:8px 4px}.countdown b{display:block;font-size:27px}.countdown span{display:block;font-size:11px;opacity:.75}.btn{display:inline-block;padding:12px 22px;margin-top:8px;border:1px solid var(--blue);border-radius:999px;color:white;text-decoration:none}.btn:hover{background:var(--blue);color:var(--navy)}@media(max-width:420px){.details{grid-template-columns:1fr}.countdown div{width:60px}}
+</style>
+</head>
+<body>
+<main class="page"><article class="card">
+  <div class="ring" aria-hidden="true">∞</div>
+  <h1>دعوة زواج</h1>
+  <div class="names">حمزة <span>♥</span> تقى</div>
+  <p class="sub">نتشرف بدعوتكم لحضور حفل الزفاف ومشاركتنا فرحتنا</p>
+  <div class="details">
+    <div class="box"><strong>الجمعة</strong><span>1 يناير 2027</span></div>
+    <div class="box"><strong>قاعة كاتليا</strong><span>ازكي</span></div>
+  </div>
+  <div class="countdown" aria-label="العد التنازلي">
+    <div><b id="d">0</b><span>يوم</span></div>
+    <div><b id="h">0</b><span>ساعة</span></div>
+    <div><b id="m">0</b><span>دقيقة</span></div>
+    <div><b id="s">0</b><span>ثانية</span></div>
+  </div>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Izki%20Oman" target="_blank" rel="noopener">فتح الموقع على الخريطة</a>
+</article></main>
+<script>
+const target=new Date(2027,0,1,19,30,0).getTime();
+function tick(){const t=Math.max(0,target-Date.now()),d=Math.floor(t/86400000),h=Math.floor(t%86400000/3600000),m=Math.floor(t%3600000/60000),s=Math.floor(t%60000/1000);document.getElementById('d').textContent=d;document.getElementById('h').textContent=h;document.getElementById('m').textContent=m;document.getElementById('s').textContent=s}tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
